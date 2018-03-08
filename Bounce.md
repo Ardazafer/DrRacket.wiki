@@ -1,4 +1,3 @@
-## Bounce
 **Here are some screenshots from the game:**
 ***
 
