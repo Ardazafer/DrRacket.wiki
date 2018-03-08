@@ -2,5 +2,4 @@
 ***
 
 
-![Screenshot](https://cdn.pbrd.co/images/HaS3Mii.png)
-![Screenshot2](https://cdn.pbrd.co/images/HaS71xd.png)
+![Screenshot](https://cdn.pbrd.co/images/HaS3Mii.png) ![Screenshot2](https://cdn.pbrd.co/images/HaS71xd.png)
