@@ -1,4 +1,4 @@
-![](https://cdn.pbrd.co/images/HaSdR4A.png)
+![](https://i.ibb.co/c2Pr4gb/Screenshot-3.png)
 
 ## **Here's a much simpler version :D**
 
